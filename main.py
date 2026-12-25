@@ -5,8 +5,8 @@ import flet as ft
 import requests
 
 # ---------- SHARING SETUP (see instructions) ----------
-DB_URL = ""  # e.g. "https://your-project-default-rtdb.firebaseio.com"
-SECRET = "change-this-to-a-long-random-word"
+DB_URL = "https://usdaily-b27c2-default-rtdb.firebaseio.com/"  # e.g. "https://your-project-default-rtdb.firebaseio.com"
+SECRET = "usdaily//anna//chelli"
 
 USERS = {
     "vaibhavi": {
